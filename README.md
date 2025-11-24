@@ -1,0 +1,2 @@
+# Smart-Building-Energy-Management-sysytem-Using-Machine-Learning-and-IoT
+A Smart Building Energy Management System uses IoT sensors to monitor electricity, temperature, and occupancy data. Machine learning analyzes these patterns to optimize power usage, reduce wastage, and automate devices like HVAC and lighting. This system improves energy efficiency, lowers costs, and enhances building sustainability.
